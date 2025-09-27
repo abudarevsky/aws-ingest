@@ -1,0 +1,11 @@
+# Node/CDK
+cdk/node_modules
+cdk/dist
+cdk/cdk.out
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
