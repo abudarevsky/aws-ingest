@@ -1,0 +1,754 @@
+{
+  "processed_devices": [
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-01T03:20:16Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-01T03:33:08Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-01T11:50:46Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-01T19:22:08Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-01T23:45:09Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-02T07:05:09Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-02T07:29:52Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-02T08:36:28Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-02T09:53:39Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-02T19:27:26Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-03T04:32:04Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-03T05:03:31Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-03T08:13:14Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-03T12:12:31Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-03T13:08:56Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-04T05:51:46Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-04T06:50:26Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-04T09:51:08Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-04T11:39:26Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-04T19:27:05Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-05T02:32:26Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-05T10:05:50Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-05T10:53:57Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-05T11:12:20Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-05T21:55:30Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-06T04:23:58Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-06T11:09:49Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-06T16:54:40Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-06T18:40:42Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-06T22:55:57Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-07T05:50:17Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-07T07:45:09Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-07T11:10:46Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-07T16:22:58Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-07T22:27:03Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-08T10:00:30Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-08T10:55:22Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-08T18:57:58Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-08T20:43:47Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-08T23:54:13Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-09T16:19:34Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-09T16:28:52Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-09T17:14:19Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-09T20:25:00Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-09T22:56:28Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-10T02:19:47Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-10T11:31:03Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-10T12:02:03Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-10T16:55:55Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-10T17:08:29Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-11T02:53:16Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-11T03:57:53Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-11T10:44:48Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-11T12:44:58Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-11T17:02:56Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-12T00:30:55Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-12T04:28:04Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-12T07:43:47Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-12T19:29:12Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-12T20:43:04Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-13T04:25:14Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-13T13:19:37Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-13T13:27:46Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-13T15:26:23Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-13T18:10:42Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-14T00:27:19Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-14T02:55:41Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-14T12:21:27Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-14T13:17:02Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-14T19:12:33Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-15T02:13:00Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-15T02:56:45Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-15T09:34:55Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-15T10:51:41Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-15T19:15:20Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-16T02:49:15Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-16T02:49:51Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-16T05:17:03Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-16T10:56:17Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-16T13:21:57Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-17T00:35:29Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-17T02:56:25Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-17T07:02:48Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-17T12:45:53Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-17T13:09:46Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-18T00:39:41Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-18T01:16:24Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-18T01:49:45Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-18T03:12:53Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-18T03:58:30Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-19T10:28:28Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-19T11:32:03Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-19T17:56:49Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-19T20:36:38Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-19T22:46:36Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-20T04:58:06Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-20T15:33:50Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-20T16:58:08Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-20T18:17:58Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-20T20:42:55Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-21T05:36:51Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-21T05:48:33Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-21T18:17:41Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-21T23:39:34Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-21T23:52:37Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-22T01:08:24Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-22T01:42:59Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-22T10:08:49Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-22T14:54:35Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-22T15:25:47Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-23T04:22:37Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-23T07:02:34Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-23T07:40:27Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-23T11:10:17Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-23T19:43:12Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-24T02:53:12Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-24T10:48:08Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-24T13:57:47Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-24T15:34:30Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-24T21:23:44Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-25T03:03:31Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-25T05:10:32Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-25T08:49:22Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-25T16:36:50Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-25T19:22:50Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erasure failed",
+      "timestamp": "2025-09-26T01:18:05Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-26T08:00:04Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-26T18:40:53Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-26T19:50:28Z"
+    },
+    {
+      "type": "server",
+      "state": "erased",
+      "timestamp": "2025-09-26T20:51:11Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-27T03:06:25Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-27T05:27:01Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-27T07:37:42Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-27T15:19:40Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-27T21:20:30Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-28T01:51:19Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-28T11:23:30Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-28T12:58:30Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-28T18:53:45Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-28T23:35:34Z"
+    },
+    {
+      "type": "server",
+      "state": "erasure failed",
+      "timestamp": "2025-09-29T03:30:29Z"
+    },
+    {
+      "type": "phone",
+      "state": "erasure failed",
+      "timestamp": "2025-09-29T10:20:29Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-29T10:33:18Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-29T19:51:31Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-29T20:10:12Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-30T15:50:05Z"
+    },
+    {
+      "type": "tablet",
+      "state": "erased",
+      "timestamp": "2025-09-30T15:54:19Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erasure failed",
+      "timestamp": "2025-09-30T16:30:19Z"
+    },
+    {
+      "type": "laptop",
+      "state": "erased",
+      "timestamp": "2025-09-30T17:28:43Z"
+    },
+    {
+      "type": "phone",
+      "state": "erased",
+      "timestamp": "2025-09-30T17:36:39Z"
+    }
+  ]
+}

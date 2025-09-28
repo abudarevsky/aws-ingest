@@ -41,8 +41,6 @@ We need to:
    * A pointer message is enqueued into **SQS**.
    * Response immediately returns `{ request_id, items_received }`.
 
-
-
 2. **Processing (async)**
 
    * `SQS → Lambda` consumes messages.
@@ -50,12 +48,21 @@ We need to:
 
      * Stores each event in **DeviceEvents** (DynamoDB).
      * Updates **Aggregates** (DynamoDB counters) using atomic `ADD` for `{date, type, state}`.
+     * Doesn't use Global Secondary Index (GSI) for simplicity and cost reasons
    * This ensures **idempotency** and **O(1) metric queries**.
 
 3. **Querying**
 
    * `GET /metrics?date=YYYY-MM-DD` → returns aggregates for that date.
+   * `GET /metrics?from=2023-06-15&to=2023-06-16` → returns aggregates for that date range.
+   * The maximum number of days to return is configured via `MAX_RANGE_DAYS` environment variable.
+   * Due to lack of GSI iterates over data range generating keys per one signgle date in the loop
    * Latency: a few ms, predictable at scale.
+  
+4. **Visualization**
+   * React component `MetricsChardCard.tsx` is an example for stacked bar chart to show aggregated statistics by state or type
+    
+![Chart example](./chart.svg)
 
 ### AWS services chosen
 
@@ -112,7 +119,7 @@ Returns all type/state counts for that day.
 {
   "size": 0,
   "query": {
-    "range": { "timestamp": { "gte": "2023-06-16T00:00:00Z", "lte": "2023-06-16T23:59:59Z" } }
+    "range": { "timestamp": { "gte": "2023-06-15T00:00:00Z", "lte": "2023-06-16T23:59:59Z" } }
   },
   "aggs": {
     "by_date": {
@@ -194,5 +201,22 @@ Expected output:
 * **DynamoDB counters** provide **blazing fast** aggregate reads.
 * **OpenSearch** integration is scaffolded but optional, showing awareness of ELK requirements.
 * This balance shows scalability, cost‑awareness, and pragmatism.
+
+
+## Sample generation
+
+* `generate_sample.py` is provided to generate sample data
+
+### Dry run (generate file)
+
+```bash
+python generate_sample.py --start-date 2025-09-01 --end-date 2025-09-30 --dry-run
+```
+
+### Ingest sample data
+
+```bash
+python generate_sample.py --start-date 2025-09-01 --end-date 2025-09-30 --api $API
+```
 
 
