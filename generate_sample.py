@@ -14,7 +14,7 @@ Examples:
   python generate_sample.py --dry-run --output my_sample.json
 
   # POST to API (make sure the URL includes the stage, e.g., /prod)
-  python generate_sample.py --api https://abc123.execute-api.eu-west-1.amazonaws.com/prod \
+  python generate_sample.py --api $API \
     --start-date 2023-06-15 --end-date 2023-06-16 --per-day 25
 """
 
